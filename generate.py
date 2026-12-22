@@ -58,6 +58,9 @@ def build_paths(
     elif template_name == '--lib':
         template_path = Path(f'docs/library.html')
         output_path = Path(f'docs/library.html')
+    elif template_name == '--pp':
+        template_path = Path(f'docs/pp.html')
+        output_path = Path(f'docs/pp.html')
     else:
         template_path = TEMPLATE_DIR / template_name
         output_path = Path(output_path)

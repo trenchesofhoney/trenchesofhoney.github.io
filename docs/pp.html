@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philosophy & Psychology | Trenches of Honey</title>
+
+<style>
+:root {
+  --ink: #292929;
+  --muted: #777;
+  --line: #dedbd4;
+  --paper: #fff;
+  --section: #f5f3ee;
+  --accent: #765d43;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 32px 22px 70px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 1120px;
+  margin: auto;
+}
+
+nav {
+  margin-bottom: 38px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+a { color: var(--accent); }
+
+h1 {
+  font-size: clamp(30px, 5vw, 43px);
+  font-weight: normal;
+  margin: 0 0 5px;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-style: italic;
+  margin: 0 0 26px;
+}
+
+.intro {
+  max-width: 760px;
+  margin-bottom: 32px;
+}
+
+.tools {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+  font-family: Arial, sans-serif;
+}
+
+input, select {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: white;
+  font-size: 14px;
+  border-radius: 2px;
+}
+
+input { flex: 1; min-width: 190px; }
+
+.table-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+th {
+  text-align: left;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--muted);
+  border-bottom: 2px solid var(--line);
+  padding: 12px 10px;
+}
+
+td {
+  padding: 15px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.period td {
+  background: var(--section);
+  color: var(--accent);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  padding: 11px 10px;
+}
+
+.thinker { width: 19%; }
+.works { width: 43%; }
+.discipline { width: 14%; }
+.editions { width: 24%; }
+
+.name { font-weight: bold; }
+.dates { color: var(--muted); font-size: 13px; }
+
+.work-list { margin: 0; padding-left: 17px; }
+.work-list li { margin-bottom: 3px; }
+
+.edition {
+  margin-bottom: 9px;
+  font-size: 14px;
+}
+
+.edition strong { display: block; }
+
+.empty {
+  color: #999;
+  font-style: italic;
+  font-size: 13px;
+}
+
+.tag {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+footer {
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+@media(max-width:600px) {
+  body { padding: 22px 14px 50px; }
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<nav>
+  <a href="index.html">Home</a> /
+  <a href="library.html">Selected Library</a>
+</nav>
+
+<h1>Philosophy & Psychology</h1>
+<p class="subtitle">A chronological catalogue of thinkers and their works</p>
+
+<div class="intro">
+  <p>
+    A personal collection of philosophical and psychological
+    literature, arranged chronologically by thinker.
+    Major works are included as a reference framework;
+    editions listed separately represent volumes in my library.
+  </p>
+</div>
+
+<div class="tools">
+  <input id="search" type="search"
+    placeholder="Search thinkers or works...">
+
+  <select id="discipline">
+    <option value="">All disciplines</option>
+    <option value="Philosophy">Philosophy</option>
+    <option value="Psychology">Psychology</option>
+    <option value="Both">Both</option>
+  </select>
+</div>
+
+<div class="table-wrap">
+<table id="catalogue">
+<thead>
+<tr>
+  <th>Thinker</th>
+  <th>Major works</th>
+  <th>Discipline</th>
+  <th>My editions</th>
+</tr>
+</thead>
+
+<tbody>
+<tr class="period">
+   <td colspan="4">Ancient Foundations · 600–300 BCE</td>
+</tr>
+<tr data-discipline="Philosophy">
+<td><span class="name">Heraclitus</span>
+<br><span class="dates">c. 535–475 BCE</span></td>
+<td>Fragments</td>
+<td>Philosophy</td>
+<td>
+<div class="edition">
+<strong>Heraclitus: Fragments</strong>
+Haxton · 2003 · Penguin
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<footer>
+  Trenches of Honey · Philosophy & Psychology
+</footer>
+
+</main>
+
+<script>
+const search = document.getElementById('search');
+const discipline = document.getElementById('discipline');
+const rows = document.querySelectorAll('#catalogue tbody tr');
+
+function filterTable() {
+  const term = search.value.toLowerCase();
+  const field = discipline.value;
+  let visiblePeriod = null;
+
+  rows.forEach(row => {
+    if (row.classList.contains('period')) {
+      row.style.display = '';
+      visiblePeriod = row;
+      return;
+    }
+
+    const matchesText = row.innerText.toLowerCase().includes(term);
+    const matchesField = !field ||
+      row.dataset.discipline === field;
+
+    row.style.display =
+      matchesText && matchesField ? '' : 'none';
+  });
+
+  // Hide period headings with no matching thinkers below.
+  let currentPeriod = null;
+  rows.forEach(row => {
+    if (row.classList.contains('period')) {
+      currentPeriod = row;
+      currentPeriod.style.display = 'none';
+    } else if (row.style.display !== 'none' && currentPeriod) {
+      currentPeriod.style.display = '';
+    }
+  });
+}
+
+search.addEventListener('input', filterTable);
+discipline.addEventListener('change', filterTable);
+</script>
+
+</body>
+</html>

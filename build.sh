@@ -775,4 +775,28 @@ cat templates/library_endsubject.html >> docs/library.html
 cat templates/library_footer.html >> docs/library.html
 python3 generate.py --lib foo
 
+# Philosophy & Psychology
+# =================================================================================
+cp templates/pp_header.html docs/pp.html
+
+cat templates/pp_era.html >> docs/pp.html
+python3 generate.py --pp bar \
+   ERA="Ancient Foundations · 600–300 BCE" \
+
+cat templates/pp_book.html >> docs/pp.html
+python3 generate.py --pp bar \
+   SUBJECT="Philosophy" \
+   TITLE="Fragments" \
+   SUBTITLE="" \
+   THINKER="Heraclitus" \
+   AUTHOR="Haxton" \
+   YEAR="2003" \
+   PUBLISHER="Penguin" \
+   NOTES="" \
+   THINKER_DATE="c. 535–475 BCE" \
+   THINKER_DISC="" \
+
+cat templates/pp_footer.html >> docs/pp.html
+python3 generate.py --pp foo
+
 echo done

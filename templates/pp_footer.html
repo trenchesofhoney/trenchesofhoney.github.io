@@ -1,0 +1,53 @@
+</tbody>
+</table>
+</div>
+
+<footer>
+  Trenches of Honey · Philosophy & Psychology
+</footer>
+
+</main>
+
+<script>
+const search = document.getElementById('search');
+const discipline = document.getElementById('discipline');
+const rows = document.querySelectorAll('#catalogue tbody tr');
+
+function filterTable() {
+  const term = search.value.toLowerCase();
+  const field = discipline.value;
+  let visiblePeriod = null;
+
+  rows.forEach(row => {
+    if (row.classList.contains('period')) {
+      row.style.display = '';
+      visiblePeriod = row;
+      return;
+    }
+
+    const matchesText = row.innerText.toLowerCase().includes(term);
+    const matchesField = !field ||
+      row.dataset.discipline === field;
+
+    row.style.display =
+      matchesText && matchesField ? '' : 'none';
+  });
+
+  // Hide period headings with no matching thinkers below.
+  let currentPeriod = null;
+  rows.forEach(row => {
+    if (row.classList.contains('period')) {
+      currentPeriod = row;
+      currentPeriod.style.display = 'none';
+    } else if (row.style.display !== 'none' && currentPeriod) {
+      currentPeriod.style.display = '';
+    }
+  });
+}
+
+search.addEventListener('input', filterTable);
+discipline.addEventListener('change', filterTable);
+</script>
+
+</body>
+</html>
