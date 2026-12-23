@@ -29,6 +29,94 @@ cat templates/pp_era.html >> docs/pp.html
 python3 generate.py --pp bar \
    ERA="Ancient Foundations · 600–300 BCE" \
 
+# Heraclitus
+# ---------------------------------------------------------------------------------
+cat templates/pp_thinker.html >> docs/pp.html
+python3 generate.py --pp bar \
+   SUBJECT="Philosophy" \
+   AUTHOR="Heraclitus" \
+   AUTHOR_DATE="" \
+   AUTHOR_DISC="" \
+
+## ********** DUPLICATED in build.sh
+cat templates/pp_book.html >> docs/pp.html
+python3 generate.py --pp bar \
+   WORK="Fragments" \
+
+cat templates/pp_edition.html >> docs/pp.html
+python3 generate.py --pp bar \
+   SUBTITLE="" \
+   AUTHOR="Haxton" \
+   YEAR="2003" \
+   PUBLISHER="Penguin" \
+
+cat templates/pp_endbook.html >> docs/pp.html
+
+cat templates/pp_endthinker.html >> docs/pp.html
+
+# Plato
+# ---------------------------------------------------------------------------------
+cat templates/pp_thinker.html >> docs/pp.html
+python3 generate.py --pp bar \
+   SUBJECT="Philosophy" \
+   AUTHOR="Plato" \
+   AUTHOR_DATE="" \
+   AUTHOR_DISC="" \
+
+## ********** DUPLICATED in build.sh
+cat templates/pp_book.html >> docs/pp.html
+python3 generate.py --pp bar \
+   WORK="Apology" \
+
+cat templates/pp_edition.html >> docs/pp.html
+python3 generate.py --pp bar \
+   TITLE="PLATO's Apology of Socrates" \
+   SUBTITLE='A Commentary' \
+   AUTHOR='Miller' \
+   YEAR='2010' \
+   PUBLISHER='University of Oklahoma Press' \
+   NOTES='Greek with glosses and generous footnotes, rich frontmatter, essays' \
+
+cat templates/pp_endbook.html >> docs/pp.html
+
+cat templates/pp_endthinker.html >> docs/pp.html
+
+# Seneca
+# ---------------------------------------------------------------------------------
+cat templates/pp_thinker.html >> docs/pp.html
+python3 generate.py --pp bar \
+   SUBJECT="Philosophy" \
+   AUTHOR="Seneca" \
+   AUTHOR_DATE="" \
+   AUTHOR_DISC="" \
+
+## ********** DUPLICATED in build.sh
+cat templates/pp_book.html >> docs/pp.html
+python3 generate.py --pp bar \
+   WORK="Espistulae Morales" \
+
+cat templates/pp_edition.html >> docs/pp.html
+python3 generate.py --pp bar \
+   TITLE="Selected Letters" \
+   SUBTITLE='' \
+   AUTHOR='Seneca' \
+   YEAR='1916' \
+   PUBLISHER='Cambridge Greek and Latin Classics' \
+   NOTES='Latin with commentary' \
+
+cat templates/pp_edition.html >> docs/pp.html
+python3 generate.py --pp bar \
+   TITLE="Seneca's Letters from a Stoic" \
+   SUBTITLE='' \
+   AUTHOR='Gummere' \
+   YEAR='1916' \
+   PUBLISHER='Dover' \
+   NOTES='All 124 of the Espistulae Morales in English' \
+
+cat templates/pp_endbook.html >> docs/pp.html
+
+cat templates/pp_endthinker.html >> docs/pp.html
+
 # Lucretius
 # ---------------------------------------------------------------------------------
 cat templates/pp_thinker.html >> docs/pp.html

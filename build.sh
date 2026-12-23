@@ -230,6 +230,7 @@ python3 generate.py --lib bar \
    PUBLISHER='Harvard University Press' \
    NOTES='Greek with facing page translation.  Footnotes provided in both.' \
 
+## ********** DUPLICATED in build-pp.sh
 cat templates/library_book.html >> docs/library.html
 python3 generate.py --lib bar \
    SUBJECT='Greek' \
@@ -250,6 +251,7 @@ python3 generate.py --lib bar \
    PUBLISHER='Harvard University Press' \
    NOTES='Greek with facing page translation.' \
 
+## ********** DUPLICATED in build-pp.sh
 cat templates/library_book.html >> docs/library.html
 python3 generate.py --lib bar \
    SUBJECT='Greek' \
@@ -404,6 +406,7 @@ python3 generate.py --lib bar \
    PUBLISHER='HypLern Interlinear Project' \
    NOTES='Interlinear' \
 
+## ********** DUPLICATED in build-pp.sh
 cat templates/library_book.html >> docs/library.html
 python3 generate.py --lib bar \
    SUBJECT='Latin' \
@@ -414,6 +417,7 @@ python3 generate.py --lib bar \
    PUBLISHER='Cambridge Greek and Latin Classics' \
    NOTES='Latin with commentary' \
 
+## ********** DUPLICATED in build-pp.sh
 cat templates/library_book.html >> docs/library.html
 python3 generate.py --lib bar \
    SUBJECT='Latin' \
