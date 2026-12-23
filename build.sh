@@ -786,19 +786,69 @@ python3 generate.py --pp bar \
 cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
-   AUTHOR="Heraclitus" \
-   AUTHOR_DATE="c. 535–475 BCE" \
+   AUTHOR="Lucretius" \
+   AUTHOR_DATE="" \
+   AUTHOR_DISC="Epicureanism" \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
-   TITLE="Fragments" \
+   WORK="On the Nature of Things<br/>" \
+   TITLE="Greek and Roman Philosophy after Aristotle" \
    SUBTITLE="" \
-   AUTHOR="Haxton" \
-   YEAR="2003" \
-   PUBLISHER="Penguin" \
+   AUTHOR="Saunders" \
+   YEAR="1994" \
+   PUBLISHER="Free Press" \
    NOTES="" \
 
-cat templates/pp_endbook.html >> docs/pp.html
+cat templates/pp_endthinker.html >> docs/pp.html
+
+cat templates/pp_thinker.html >> docs/pp.html
+python3 generate.py --pp bar \
+   SUBJECT="Philosophy" \
+   AUTHOR="Epicurus" \
+   AUTHOR_DATE="" \
+   AUTHOR_DISC="Epicureanism" \
+
+cat templates/pp_book.html >> docs/pp.html
+python3 generate.py --pp bar \
+   WORK="Letter to Pythocles<br/>" \
+   TITLE="Greek and Roman Philosophy after Aristotle" \
+   SUBTITLE="" \
+   AUTHOR="Saunders" \
+   YEAR="1994" \
+   PUBLISHER="Free Press" \
+   NOTES="" \
+
+cat templates/pp_book.html >> docs/pp.html
+python3 generate.py --pp bar \
+   WORK="Letter to Menoeceus<br/>" \
+   TITLE="Greek and Roman Philosophy after Aristotle" \
+   SUBTITLE="" \
+   AUTHOR="Saunders" \
+   YEAR="1994" \
+   PUBLISHER="Free Press" \
+   NOTES="" \
+
+cat templates/pp_endthinker.html >> docs/pp.html
+
+cat templates/pp_thinker.html >> docs/pp.html
+python3 generate.py --pp bar \
+   SUBJECT="Psychology" \
+   AUTHOR="Maslow" \
+   AUTHOR_DATE="" \
+   AUTHOR_DISC="Humanism" \
+
+cat templates/pp_book.html >> docs/pp.html
+python3 generate.py --pp bar \
+   WORK="" \
+   TITLE="Toward a Psychology of Being" \
+   SUBTITLE="" \
+   AUTHOR="Maslow" \
+   YEAR="1968" \
+   PUBLISHER="Van Nostrand Reinhold" \
+   NOTES="" \
+
+cat templates/pp_endthinker.html >> docs/pp.html
 
 cat templates/pp_footer.html >> docs/pp.html
 python3 generate.py --pp foo
