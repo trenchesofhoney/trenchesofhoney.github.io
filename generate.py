@@ -42,13 +42,17 @@ def build_toc(
     variables['TOC'] = toc
 
 
-def build_workline(
+def build_linevars(
     variables: dict[str, str],
 ):
-    if 'WORK' in variables:
-        variables['WORKLINE'] = variables['WORK'] + '<br/>'
+    if 'TITLE' in variables:
+        variables['TITLELINE'] = variables['TITLE'] + '<br/>'
     else:
-        variables['WORKLINE'] = ''
+        variables['TITLELINE'] = ''
+    if 'NOTES' in variables:
+        variables['NOTESLINE'] = variables['NOTES'] + '<br/>'
+    else:
+        variables['NOTESLINE'] = ''
 
 
 def build_paths(
@@ -89,7 +93,7 @@ def generate(
 
     template = template_path.read_text(encoding="utf-8")
     build_toc(template,variables)
-    build_workline(variables)
+    build_linevars(variables)
     output = render(template, variables)
 
     output_path.parent.mkdir(
