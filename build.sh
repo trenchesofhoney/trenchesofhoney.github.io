@@ -783,6 +783,8 @@ cat templates/pp_era.html >> docs/pp.html
 python3 generate.py --pp bar \
    ERA="Ancient Foundations · 600–300 BCE" \
 
+# Lucretius
+# ---------------------------------------------------------------------------------
 cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
@@ -792,7 +794,7 @@ python3 generate.py --pp bar \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
-   WORK="On the Nature of Things<br/>" \
+   WORK="On the Nature of Things" \
    TITLE="Greek and Roman Philosophy after Aristotle" \
    SUBTITLE="" \
    AUTHOR="Saunders" \
@@ -802,6 +804,8 @@ python3 generate.py --pp bar \
 
 cat templates/pp_endthinker.html >> docs/pp.html
 
+# Epicurus
+# ---------------------------------------------------------------------------------
 cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
@@ -811,7 +815,7 @@ python3 generate.py --pp bar \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
-   WORK="Letter to Pythocles<br/>" \
+   WORK="Letter to Pythocles" \
    TITLE="Greek and Roman Philosophy after Aristotle" \
    SUBTITLE="" \
    AUTHOR="Saunders" \
@@ -821,7 +825,7 @@ python3 generate.py --pp bar \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
-   WORK="Letter to Menoeceus<br/>" \
+   WORK="Letter to Menoeceus" \
    TITLE="Greek and Roman Philosophy after Aristotle" \
    SUBTITLE="" \
    AUTHOR="Saunders" \
@@ -831,6 +835,8 @@ python3 generate.py --pp bar \
 
 cat templates/pp_endthinker.html >> docs/pp.html
 
+# Maslow
+# ---------------------------------------------------------------------------------
 cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Psychology" \
@@ -840,7 +846,6 @@ python3 generate.py --pp bar \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
-   WORK="" \
    TITLE="Toward a Psychology of Being" \
    SUBTITLE="" \
    AUTHOR="Maslow" \
