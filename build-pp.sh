@@ -27,7 +27,27 @@ cp templates/pp_header.html docs/pp.html
 
 cat templates/pp_era.html >> docs/pp.html
 python3 generate.py --pp bar \
-   ERA="Ancient Foundations · 600–300 BCE" \
+   ERA="Presocratic" \
+
+cat templates/pp_era.html >> docs/pp.html
+python3 generate.py --pp bar \
+   ERA="Classical Greek" \
+
+cat templates/pp_era.html >> docs/pp.html
+python3 generate.py --pp bar \
+   ERA="Hellenistic & Roman · 300 BCE–400 CE" \
+
+cat templates/pp_era.html >> docs/pp.html
+python3 generate.py --pp bar \
+   ERA="Early Christian" \
+
+cat templates/pp_era.html >> docs/pp.html
+python3 generate.py --pp bar \
+   ERA="Renaissance" \
+
+cat templates/pp_era.html >> docs/pp.html
+python3 generate.py --pp bar \
+   ERA="Contemporary" \
 
 # Heraclitus
 # ---------------------------------------------------------------------------------
@@ -35,7 +55,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Heraclitus" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="c. 535–475 BCE" \
    AUTHOR_DISC="" \
 
 ## ********** DUPLICATED in build.sh
@@ -60,7 +80,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Plato" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="c. 428–348 BCE" \
    AUTHOR_DISC="" \
 
 ## ********** DUPLICATED in build.sh
@@ -87,7 +107,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Seneca" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="384–322 BCE" \
    AUTHOR_DISC="" \
 
 ## ********** DUPLICATED in build.sh
@@ -123,7 +143,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Lucretius" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="c. 99–55 BCE" \
    AUTHOR_DISC="Epicureanism" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -142,7 +162,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Epicurus" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="384–322 BCE" \
    AUTHOR_DISC="Epicureanism" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -177,7 +197,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Epictetus" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="c. 50–135 CE" \
    AUTHOR_DISC="Stoicism" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -196,7 +216,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Cleanthes" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="c. 331–232 BCE" \
    AUTHOR_DISC="Stoicism" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -215,7 +235,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Sextus Empiricus" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="c. 160–210 CE" \
    AUTHOR_DISC="Skepticism" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -234,8 +254,8 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Lucian" \
-   AUTHOR_DATE="" \
-   AUTHOR_DISC="Skepticism" \
+   AUTHOR_DATE="c. 125–180 CE" \
+   AUTHOR_DISC="Satire" \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
@@ -253,8 +273,8 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Philo of Alexandria" \
-   AUTHOR_DATE="" \
-   AUTHOR_DISC="" \
+   AUTHOR_DATE="c. 25–15 BCE" \
+   AUTHOR_DISC="Jewish Philosophy" \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
@@ -272,8 +292,8 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Plotinus" \
-   AUTHOR_DATE="" \
-   AUTHOR_DISC="" \
+   AUTHOR_DATE="c. 204–270 CE" \
+   AUTHOR_DISC="Neoplatonism" \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
@@ -291,8 +311,8 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Justin Martyr" \
-   AUTHOR_DATE="" \
-   AUTHOR_DISC="" \
+   AUTHOR_DATE="c. 100–165 CE" \
+   AUTHOR_DISC="Apology" \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
@@ -318,8 +338,8 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Clement of Alexandria" \
-   AUTHOR_DATE="" \
-   AUTHOR_DISC="" \
+   AUTHOR_DATE="c. 147–160 CE" \
+   AUTHOR_DISC="Theology" \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
@@ -337,8 +357,8 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Origen" \
-   AUTHOR_DATE="" \
-   AUTHOR_DISC="" \
+   AUTHOR_DATE="c. 185–253 CE" \
+   AUTHOR_DISC="Theology" \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
@@ -356,8 +376,8 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Tertullian" \
-   AUTHOR_DATE="" \
-   AUTHOR_DISC="" \
+   AUTHOR_DATE="c. 155–220 CE" \
+   AUTHOR_DISC="Theology" \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
@@ -383,7 +403,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Psychology" \
    AUTHOR="Maslow" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="1908–1970 CE" \
    AUTHOR_DISC="Humanism" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -420,7 +440,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Psychology" \
    AUTHOR="Dinnerstein" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="1923–1992 CE" \
    AUTHOR_DISC="Feminism" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -444,7 +464,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Schrag" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="1928–2024 CE" \
    AUTHOR_DISC="" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -468,7 +488,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Boethius" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="c. 480–524 CE" \
    AUTHOR_DISC="" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -492,7 +512,7 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Aristotle" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="384–322 BCE" \
    AUTHOR_DISC="" \
 
 cat templates/pp_book.html >> docs/pp.html
@@ -516,12 +536,12 @@ cat templates/pp_thinker.html >> docs/pp.html
 python3 generate.py --pp bar \
    SUBJECT="Philosophy" \
    AUTHOR="Montaigne" \
-   AUTHOR_DATE="" \
+   AUTHOR_DATE="1533–1592 CE" \
    AUTHOR_DISC="" \
 
 cat templates/pp_book.html >> docs/pp.html
 python3 generate.py --pp bar \
-   WORK="Eassys" \
+   WORK="Essais" \
 
 cat templates/pp_edition.html >> docs/pp.html
 python3 generate.py --pp bar \
